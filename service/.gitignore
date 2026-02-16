@@ -1,0 +1,89 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Testnet launcher builds
+testnet-launcher/target/
+testnet-launcher/*.exe
+
+# Installer / Setup
+KASComputeInstaller/
+*.iss
+*.log
+
+# Frontend build
+public/dist/
+public/node_modules/
+node_modules/
+
+# Environment / Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# System junk
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs
+*.log
+
+# Local node identity files (sicherheitskritisch!)
+node-identity.json
+node-config.yaml
+*.key
+*.pem
+launcher/dist/
+
+
+# KASCompute sensitive node files
+configs/node-identity.json
+configs/node-config.yaml
+GeoLite2-City.mmdb
+
+
+# Cargo auto backup on Windows
+*.pdb
+
+# Legacy testnet launcher leftovers
+testnet-launcher/src/node.rs
+testnet-launcher/src/proof_of_compute.rs
+testnet-launcher/src/routes.rs
+testnet-launcher/src/scheduler.rs
+testnet-launcher/public/indexTEST.html
+
+# Local test keys & scripts
+tests/
+
+# Runtime-generated node identity / keys
+identity.json
+node_id.txt
+*_node_key.txt
+pro_node*_key.txt
+
+.tmp.driveupload/
+
+# Tauri / Rust build artifacts
+target/
+**/target/
+
+# Tauri sidecars / binaries
+launcher/src-tauri/binaries/
+launcher/sidecars/
+
+# Windows binaries
+*.exe
+
+
+# Visual Studio / IDE
+launcher/.vs/
+.vs/
+
+# Tauri sidecar binaries (do not commit)
+launcher/src-tauri/binaries/*.exe
+launcher/src-tauri/binaries/*.dll
+launcher/src-tauri/binaries/*.pdb
+

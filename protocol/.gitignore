@@ -1,0 +1,96 @@
+########################################
+# Rust / Cargo
+########################################
+/target/
+**/target/
+
+# For applications/binaries (recommended)
+Cargo.lock
+
+########################################
+# Environment / Secrets
+########################################
+.env
+.env.*
+!.env.example
+**/*.env
+
+########################################
+# Node / Launcher local secrets & identity
+########################################
+
+# Node identity (NEVER commit)
+**/node-identity.json
+**/node-identity.*
+**/*.local.*
+**/*.secret.*
+**/*.private.*
+
+# Avoid overly-broad patterns like **/*identity*
+# Broad words only for typical secret file extensions
+**/*identity*.json
+**/*identity*.toml
+**/*identity*.yaml
+**/*identity*.yml
+**/*secret*.json
+**/*secret*.toml
+**/*secret*.yaml
+**/*secret*.yml
+**/*credential*.json
+**/*credential*.toml
+**/*credential*.yaml
+**/*credential*.yml
+
+# Crypto / key material
+*.key
+*.pem
+*.pfx
+*.p12
+
+########################################
+# Launcher configs (allow examples only)
+########################################
+
+# Ignore real configs
+crates/node-launcher-v1/configs/*.json
+crates/node-launcher-v1/configs/*.yaml
+crates/node-launcher-v1/configs/*.yml
+
+# Allow example/templates & docs
+!crates/node-launcher-v1/configs/*.example.json
+!crates/node-launcher-v1/configs/*.example.yaml
+!crates/node-launcher-v1/configs/*.example.yml
+!crates/node-launcher-v1/configs/README.md
+
+########################################
+# Logs / runtime artifacts
+########################################
+*.log
+logs/
+tmp/
+.cache/
+
+########################################
+# OS / Editor
+########################################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+########################################
+# Windows-specific
+########################################
+*.exe
+*.pdb
+
+########################################
+# Misc safety net
+########################################
+secrets.*
+credentials.*
+
+# Visual Studio / IDE
+launcher/.vs/
+.vs/
+
